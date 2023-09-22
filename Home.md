@@ -7,7 +7,9 @@ COMPLEX-IT is a web-based and downloadable RShiny app designed for non-specialis
 The applications of COMPLEX-IT are wide ranging, and with the appropriate dataset and an inquisitive mind could include: 
 * With limited resources as a local government authority, how effective would targeting education deprivation be in improving overall deprivation levels in our communities?
 * As a social researcher with over 100 social experiment results, how can I group these into coherent groups?
-* What are the relationships between the many variables in my large dataset.
+* As a biologist, what are the relationships between the many variables in my large dataset relating to plant and animal responses to ecosystem stress?
+
+**In short, you don't need any technical expertise to start using COMPLEX-IT, all you need is a dataset you want to explore and a curious mind!**
 
 ## Layout of the App
 
@@ -24,8 +26,23 @@ The applications of COMPLEX-IT are wide ranging, and with the appropriate datase
 
 
 
-### # Run Scenario Simulations
-**5) Simulate Your Scenarios, Policies, or Interventions --** Here you can interrogate how well your clustering from step two matched up with what the AI found. For example, you can visualise your cases (and the clusters you put them in) compared to where the AI placed them on its SOM grid: do the two match up, and if not, why not?
+### Run Scenario Simulations
+**5) Simulate Your Scenarios, Policies, or Interventions --**
+
+
+
+### Run Data-Forecasting/Classification
+**6) Use AI to Predict the Cluster Membership of New Cases --**
+
+
+### Systems Mapping Tab
+**7) Use Systems Mapping to Explore Your Cluster Variables --**
+
+
+
+### Export Your Results
+**8) Generate Your Report --**
+
 
 
 
